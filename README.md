@@ -1,4 +1,10 @@
-## Hi there 👋
+## About me 
+
+My name is Amy Hoyt and I'm a current third year at the Khoury College of Computer Science at Northeastern University pursuing a Bachelor of Science in Computer Science with a concentration in Human-Centered Computing and minors in Design and Innovation in Engineering and Consulting. 
+
+I am interested in technical and management roles. I enjoy web/mobile app design and development, project management, and data analysis. I'm interested in working in a collaborative space revolving around technology. I have experience in data analysis at a previous internship as well as management and client work from past experiences. 
+
+I have taken course work in computer science, consulting, and engineering, and use these skills and my experience while in a professional settings. My peers, instructors and co-workers have described me as a detail-oriented and dedicated worker. I have experience volunteering and in leadership positions, as both a vice president and treasurer at educational organizations. I’ve worked on many teams in the past and do so currently, due to my strong values in collaboration and learning from others.
 
 <!--
 **amyhoyt625/amyhoyt625** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
