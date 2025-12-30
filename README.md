@@ -1,4 +1,4 @@
-## About me 
+## About me!
 
 My name is Amy Hoyt and I'm a current third year at the Khoury College of Computer Science at Northeastern University pursuing a Bachelor of Science in Computer Science with a concentration in Human-Centered Computing and minors in Design and Innovation in Engineering and Consulting. 
 
